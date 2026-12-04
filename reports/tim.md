@@ -315,7 +315,7 @@ Validasi otomatis dijalankan melalui modul `src/validasi/` dan terintegrasi penu
 4. **R13 & R14 (Selisih agregasi kejadian 2021/2022):** Terdapat selisih +49 kejadian (2021) dan +51 kejadian (2022) pada jumlahan kab/kota vs provinsi. *Tindak lanjut:* Diklasifikasikan sebagai `vintage berbeda` (*cut-off* sistem pelaporan daerah vs rilis provinsi), dicatat di `reports/validasi-agregasi-kabupaten.csv` dan **K-049**.
 5. **Mekanisme Aturan Gagal (Fail-Fast):** Seluruh aturan keras menerapkan *fail-fast*. Apabila ada 1 baris melanggar (misalnya kunci panel ganda atau nilai negatif), pipeline langsung menghentikan proses (`sys.exit`) dan mencatat pelanggaran di `reports/validasi.md`. Pada eksekusi data tim saat ini: `aturan_gagal = 0`.
 
-Laporan lengkap hasil validasi terdokumentasi di [reports/validasi.md](file:///c:/Users/HP/workbench-workspace/capstone-data-wrangling/reports/validasi.md).
+Laporan lengkap hasil validasi terdokumentasi di [reports/validasi.md](validasi.md).
 
 ## Pembagian kerja
 
