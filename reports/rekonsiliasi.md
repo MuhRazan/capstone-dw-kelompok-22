@@ -6,7 +6,7 @@ Dokumen ini memuat tabel rekonsiliasi analitik nasional Gold, perbandingan seri 
 
 ## 1. Arsitektur Tabel Rekonsiliasi Nasional Gold
 
-Tabel rekonsiliasi analitik dibentuk langsung dari tabel nasional Gold melalui modul [src/gold/rekonsiliasi.py](file:///c:/Users/HP/workbench-workspace/capstone-data-wrangling/src/gold/rekonsiliasi.py) yang dieksekusi otomatis oleh `python pipeline.py`.
+Tabel rekonsiliasi analitik dibentuk langsung dari tabel nasional Gold melalui modul [src/gold/rekonsiliasi.py](../src/gold/rekonsiliasi.py) yang dieksekusi otomatis oleh `python pipeline.py`.
 
 * **Format Berkas:**
   * Parquet: `data/gold/tabel_rekonsiliasi.parquet` (136 baris)
