@@ -5,6 +5,12 @@ data/LISENSI.md
 # Silver dan Gold boleh di-commit bila < 20 MB (dinilai dan dicocokkan); basis data besar tidak
 *.duckdb
 *.db
+data/gold/*.sqlite
+*.sqlite3
 __pycache__/
 .ipynb_checkpoints/
 .venv/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
