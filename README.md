@@ -45,8 +45,8 @@ src/validasi/ (Validasi Otomatis)
 
 ## Temuan Utama
 
-- **Celah panel (*structurally missing*):** Pada kerangka grid 38 provinsi × 16 tahun × 10 seri (6.080 sel), sebanyak 90,00% sel pada rincian `total` kosong—terutama pada 2010–2020 karena BNPB belum merilis rincian korban per provinsi secara terbuka. Pada panel Gold, 236 sel berstatus `belum_ada` (Kalimantan Utara sebelum 2012 dan 4 DOB Papua sebelum 2022). Tidak dilakukan imputasi buatan.
-- **Anomali & galat input:** Dari 1.233 calon anomali (IQR 1,5 dan $|z| > 3$ pada skala `log1p`), **1.227 adalah outlier asli** akibat bencana besar (mis. banjir Aceh 2025, gempabumi Sulteng 2018) dan dipertahankan utuh. Dua galat input ekstrem pada `korban_mengungsi_per_100rb` tahun 2025 (Aceh `16.836,54` dan Maluku Utara `2.033,56`) ditandai dan dibersihkan pada `silver_clean.parquet`.
+- **Celah panel (*structurally missing*):** Pada kerangka grid 38 provinsi × 16 tahun × 10 seri pada rincian `total` (6.080 sel), 90,00% sel kosong karena BNPB tidak menerbitkan baris `total` korban per provinsi. Nilai korban di panel Gold dihitung dari rincian jenis bencana, yang tersedia 2021–2025 untuk sebagian seri. Pada panel Gold, 236 sel berstatus `belum_ada` (Kalimantan Utara sebelum 2013 dan 4 DOB Papua sebelum 2023). Tidak dilakukan imputasi buatan.
+- **Anomali & galat input:** Dari 1.233 calon anomali (IQR 1,5 dan $|z| > 3$ pada skala `log1p`), **1.227 adalah outlier asli** akibat bencana besar (mis. banjir Aceh 2025 dan gempa Jawa Barat 2022) dan dipertahankan utuh. Dua galat input ekstrem pada `korban_mengungsi_per_100rb` tahun 2025 (Aceh `16.836,54` dan Maluku Utara `2.033,56`) ditandai dan dibersihkan pada `silver_clean.parquet`.
 - **Rekonsiliasi 3 pasangan (selisih median = `0,0`):**
   - *Rasio per 100.000 penduduk (2025):* Perhitungan ulang dari jumlah korban dan `jumlah_penduduk` (`284.438.800`) cocok sempurna (**selisih 0,000000**) terhadap publikasi BNPB (`405,993486` mengungsi/100rb; `0,660951` meninggal+hilang/100rb; kategori `metode berbeda`).
   - *Agregasi kab/kota vs rekap provinsi (2021–2022):* Keempat seri korban jiwa cocok 100% (**selisih 0**), sedangkan `kejadian` berselisih **+49** (2021) dan **+51** (2022) akibat perbedaan *cut-off vintage* dan pencatatan kejadian lintas kabupaten (`vintage berbeda`).
@@ -88,8 +88,8 @@ src/validasi/ (Validasi Otomatis)
 | Charrlindah | 124450037 | Profil dan pembersihan | Profiling |
 | Nazlah Auliya | 124450054 | Validasi dan dokumentasi | Quality Assurance |
 | Muhammad Rafka Fatih A | 124450089 | Integrasi, penyimpanan, dan skala | Integrator |
-| Muhammad Harvinsyah | 124450107 | Ekstraksi dan lineage | Data Engineer |
-| Cika Adelia Br Marbun | 124450128 | Ekstraksi format | Data Engineer |
+| Cika Adelia Br Marbun | 124450107 | Ekstraksi dan lineage | Data Engineer |
+| Muhammad Harvinsyah | 124450128 | Ekstraksi format | Data Engineer |
 
 ## Tautan Laporan dan Dokumentasi
 
@@ -103,7 +103,7 @@ src/validasi/ (Validasi Otomatis)
   - Verifikasi Katalog Seri: [reports/verifikasi-katalog.md](reports/verifikasi-katalog.md)
 - **Kamus Data & Katalog:** [docs/data-dictionary.md](docs/data-dictionary.md), [docs/katalog-seri.csv](docs/katalog-seri.csv), [log-keputusan.csv](log-keputusan.csv)
 - **Log Penggunaan AI:** [AI_LOG.md](AI_LOG.md)
-- **Laporan Individu:** [124450037](reports/individu/124450037.md), [124450054](reports/individu/124450054.md), [124450089](reports/individu/124450089.md), [124450107](reports/individu/124450107.md)
+- **Laporan Individu:** [124450031](reports/individu/124450031.md), [124450037](reports/individu/124450037.md), [124450054](reports/individu/124450054.md), [124450089](reports/individu/124450089.md), [124450107](reports/individu/124450107.md), [124450128](reports/individu/124450128.md)
 
 ## Cara menjalankan ulang
 
