@@ -201,7 +201,7 @@ Lima aturan dengan catatan:
 
 ### Waktu dan perintah reproduksi
 
-Uji dari klon bersih dijalankan pada 6 Desember 2026 dengan data mentah 44 berkas sesuai `MANIFEST.csv`. Waktu `python pipeline.py`: 22,32 detik. Waktu ini hanya untuk pipeline; unduh data tidak termasuk. Lingkungan uji: Windows, Python 3.14.10, pandas 3.1.2, pyarrow 26.0.1, openpyxl 3.1.5, duckdb 2.0.1, pandera 0.36.0, dan matplotlib 3.11.2.
+Uji dari klon bersih dijalankan pada 6 Desember 2026 dengan data mentah 44 berkas sesuai `MANIFEST.csv`. Waktu `python pipeline.py`: 7,38 detik pada uji klon bersih #40. Di mesin 124450031, run pertama 22,32 detik dan run kedua 6,87 detik; run pertama lebih lambat karena venv dan cache masih dingin. Waktu ini hanya untuk pipeline; unduh data tidak termasuk. Lingkungan uji 124450031: Windows, Python 3.14.10, pandas 3.1.2, pyarrow 26.0.1, openpyxl 3.1.5, duckdb 2.0.1, pandera 0.36.0, dan matplotlib 3.11.2.
 
 Perintah reproduksi:
 
